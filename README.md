@@ -1,4 +1,3 @@
-# ===============================
 # Install ROS2 Packages (Jazzy)
 # ===============================
 sudo apt update
